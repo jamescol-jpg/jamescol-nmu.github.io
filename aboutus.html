@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>About Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("https://i.pinimg.com/originals/69/39/38/69393807345fb4a99e362c83d528f977.jpg");
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding-top: 10px;
+      padding-bottom: 20px;
+    }
+
+    .bordered-container {
+      border: 15px groove rgb(0, 0, 0);
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(255, 255, 255, 0.8);
+      margin: 0 20px;
+    }
+
+    .bordered-container ul {
+      display: contents;
+      padding: 0;
+      margin: 0;
+    }
+
+    .bordered-container li {
+      list-style-type: none;
+    }
+
+    .bordered-container a {
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .bordered-container li:first-child a {
+      font-size: 2rem;
+    }
+
+    
+    .main-content {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center; 
+      padding-bottom: 20px;
+    }
+
+   
+    .text-box {
+      background-color: rgba(255, 255, 255, 0.95); 
+      width: 60%;                
+      max-width: 800px;          
+      padding: 40px;             
+      border: 5px solid black;   
+      border-radius: 15px;       
+      box-shadow: 0 0 20px rgba(0,0,0,0.7); 
+      text-align: center;
+    }
+
+    .text-box h2 {
+        margin-top: 0;
+        font-size: 2.5rem;
+    }
+
+    .text-box p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="bordered-container">
+      <ul>
+        <li>
+          <h1><a href="https://euclid.nmu.edu/~jamescol/finalweb/gameswebsite.html">Home</a></h1>
+        </li>
+        <li>
+          <h2><a href="https://euclid.nmu.edu/~jamescol/finalweb/aboutus.html">About Us</a></h2>
+        </li>
+        <li>
+          <h2><a href="https://euclid.nmu.edu/~jamescol/finalweb/contactus.html">Contact Us</a></h2>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="main-content">
+    
+    <div class="text-box">
+      <h2>Who We Are</h2>
+      <p>
+        Welcome to our gaming hub! We are dedicated to providing the best retro and modern gaming experiences directly in your browser.
+      </p>
+      <p>
+        Our mission is to preserve classic titles and make them accessible to everyone, everywhere. Feel free to browse our collection and contact us if you have any requests!
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>

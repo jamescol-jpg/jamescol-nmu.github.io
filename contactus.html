@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>About Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("https://i.pinimg.com/originals/69/39/38/69393807345fb4a99e362c83d528f977.jpg");
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding-top: 10px;
+      padding-bottom: 20px;
+    }
+
+    .bordered-container {
+      border: 15px groove rgb(0, 0, 0);
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(255, 255, 255, 0.8);
+      margin: 0 20px;
+    }
+
+    .bordered-container ul {
+      display: contents;
+      padding: 0;
+      margin: 0;
+    }
+
+    .bordered-container li {
+      list-style-type: none;
+    }
+
+    .bordered-container a {
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .bordered-container li:first-child a {
+      font-size: 2rem;
+    }
+
+    .main-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column; 
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 20px;
+      gap: 30px; 
+    }
+
+    .text-box {
+      background-color: rgba(255, 255, 255, 0.95);
+      border: 10px groove rgb(0, 0, 0);
+      padding: 40px;
+      border-radius: 10px;
+      text-align: center;
+      width: 50%;
+      max-width: 600px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .text-box h2 {
+      margin-top: 0;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .text-box p {
+      font-size: 1.2rem;
+      line-height: 1.5;
+    }
+
+    
+    .rate-form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .form-group {
+      width: 100%;
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-group input, 
+    .form-group select, 
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box; 
+      font-family: Arial, sans-serif;
+    }
+
+    button.submit-btn {
+      background-color: black;
+      color: white;
+      padding: 10px 30px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background-color 0.3s;
+    }
+
+    button.submit-btn:hover {
+      background-color: #333;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="bordered-container">
+      <ul>
+        <li>
+          <h1><a href="https://euclid.nmu.edu/~jamescol/finalweb/gameswebsite.html">Home</a></h1>
+        </li>
+        <li>
+          <h2><a href="https://euclid.nmu.edu/~jamescol/finalweb/aboutus.html">About Us</a></h2>
+        </li>
+        <li>
+          <h2><a href="https://euclid.nmu.edu/~jamescol/finalweb/contactus.html">Contact Us</a></h2>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="main-content">
+
+    <div class="text-box">
+      <h2>Contact Us</h2>
+      <p>
+        Phone: 847-883-0924
+      </p>
+      <p>
+        Email: gamessite@gmail.com
+      </p>
+    </div>
+
+    <div class="text-box">
+      <h2>Rate Us</h2>
+      <form class="rate-form" action="mailto:gamessite@gmail.com" method="post" enctype="text/plain">
+        
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="rating">Rating:</label>
+          <select id="rating" name="rating">
+            <option value="5 stars">★★★★★ (Excellent)</option>
+            <option value="4 stars">★★★★☆ (Good)</option>
+            <option value="3 stars">★★★☆☆ (Average)</option>
+            <option value="2 stars">★★☆☆☆ (Fair)</option>
+            <option value="1 star">★☆☆☆☆ (Poor)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comments">Comments:</label>
+          <textarea id="comments" name="comments" rows="4" placeholder="Tell us what you think..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Rating</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
